@@ -1,0 +1,8 @@
+{
+  "scope": "OpenDocument 文本文档（ODT）标题与段落结构读取器，统计 `<text:h>` 与 `<text:p>` 节点并拒绝空文档或未知脚本元素。",
+  "domain": "含标题/段落/未知节点的 ODT 片段共 24 组读取验证。",
+  "mutant": [
+    "    if headings == 0 && paragraphs == 0 {",
+    "    if false {"
+  ]
+}
