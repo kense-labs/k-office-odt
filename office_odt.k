@@ -1,7 +1,7 @@
 namespace office_odt;
 
 import std;
-import .internal.core;
+import .internal.office_odt_core;
 
 struct OdtDoc {
     ok:         bool = false,
@@ -21,11 +21,11 @@ fn read_text(xml: const u8[:]) -> OdtDoc {
     var headings:   i64 = 0;
     var paragraphs: i64 = 0;
     for i in 0..xml.len {
-        if core::match_at(xml, i, "<text:script>") {
+        if office_odt_core::match_at(xml, i, "<text:script>") {
             return OdtDoc { ok: false, rc: 2, .. };
         }
-        if core::match_at(xml, i, "<text:h>") { headings += 1; }
-        if core::match_at(xml, i, "<text:p>") { paragraphs += 1; }
+        if office_odt_core::match_at(xml, i, "<text:h>") { headings += 1; }
+        if office_odt_core::match_at(xml, i, "<text:p>") { paragraphs += 1; }
     }
     if headings == 0 && paragraphs == 0 {
         return OdtDoc { ok: false, rc: 1, .. };
