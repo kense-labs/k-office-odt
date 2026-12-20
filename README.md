@@ -1,6 +1,6 @@
 # k-office-odt
 
-K1385 · 开放文档格式 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1385 · 开放文档格式 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 OpenDocument 文本文档（ODT）标题与段落结构读取器，统计 `<text:h>` 与 `<text:p>` 节点并拒绝空文档或未知脚本元素。
 
@@ -11,7 +11,7 @@ OpenDocument 文本文档（ODT）标题与段落结构读取器，统计 `<text
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import office_odt;`：
 
 ```sh
-k add kense-labs/k-office-odt --version "^0.1.0"
+k add kense-labs/k-office-odt --version "^0.1.1"
 k lock
 k audit
 ```
