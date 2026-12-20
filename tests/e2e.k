@@ -11,5 +11,9 @@ fn main() {
 
     let empty = office_odt::read_text("<office:body/>");
     assert(!empty.ok && empty.rc == 1);
+    assert(office_odt::odt_diagnostic(0) == "ok");
+    assert(office_odt::odt_diagnostic(1) == "no_text_blocks_found");
+    assert(office_odt::odt_diagnostic(2) == "unsupported_odt_script");
+    assert(office_odt::odt_diagnostic(99) == "unknown_error");
     print("E2E OK");
 }
