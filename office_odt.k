@@ -10,14 +10,14 @@ struct OdtDoc {
     paragraphs: i64  = 0,
 }
 
-fn odt_diagnostic(rc: i64) -> const u8[:] {
+inline fn odt_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "no_text_blocks_found"; }
     if rc == 2 { return "unsupported_odt_script"; }
     return "unknown_error";
 }
 
-fn read_text(xml: const u8[:]) -> OdtDoc {
+inline fn read_text(xml: const u8[:]) -> OdtDoc {
     var headings:   i64 = 0;
     var paragraphs: i64 = 0;
     for i in 0..xml.len {
