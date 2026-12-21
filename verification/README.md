@@ -1,6 +1,6 @@
 # 有限域契约验证
 
-- 实现提交 `50325ad3aaae99d8cd5c8a57d1fbf1d6afaf11bd`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
+- 实现提交 `14f9df9e8726ee0715bbdb83c7facaa33a687bce`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
 - [端到端程序](../tests/e2e.k) 通过。验证范围为OpenDocument 文本文档（ODT）标题与段落结构读取器，统计 `<text:h>` 与 `<text:p>` 节点并拒绝空文档或未知脚本元素。
 - [独立判据及枚举](model.k) 生成 24 个观察值，期望为真的有 12 个，为假的有 12 个。
 - 输入边界为含标题/段落/未知节点的 ODT 片段共 24 组读取验证。
